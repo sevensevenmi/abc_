@@ -8,10 +8,14 @@ cookie集合：https://cdn.jsdelivr.net/gh/pxylen/abc_@master/task/AllinOne.cook
 
 自用QX订阅(京东)：https://cdn.jsdelivr.net/gh/pxylen/abc_@master/rule/qx_jd.json
 
+开源节点库：https://raw.githubusercontent.com/Ruk1ng001/freeSub/refs/heads/main/clash.yaml
+
 
 饮水思源：
 
-[@freebaipiao](https://github.com/freebaipiao/freebaipiao) - freebaipiao
+[@freenode](https://github.com/ripaojiedian/freenode) - freenode
+
+[@ZYFXS](https://github.com/ZYFXS/ZYFXS001) - ZYFXS
 
 [@blackmatrix7](https://github.com/blackmatrix7/ios_rule_script) - blackmatrix7
 
@@ -47,5 +51,32 @@ cookie集合：https://cdn.jsdelivr.net/gh/pxylen/abc_@master/task/AllinOne.cook
 
 [@passerby-b](https://github.com/passerby-b/JDDJ) - passerby-b
 
+[@hwanz](https://github.com/hwanz/SSR-V2ray-Trojan-vpn) - 白嫖机场
 
+IP纯净测试：
 
+https://ip.net.coffee/claude/
+
+https://iplark.com/
+
+https://ippure.com/
+
+https://ipdata.co/
+
+https://ipip0.net/
+
+https://ping0.cc/
+
+https://scamalytics.com/
+
+节点池：
+
+Ruk1ng001：https://raw.githubusercontent.com/Ruk1ng001/freeSub/refs/heads/main/clash.yaml  
+
+go4sharing：https://raw.githubusercontent.com/go4sharing/sub/main/sub.yaml
+
+anaer：https://raw.githubusercontent.com/anaer/Sub/refs/heads/main/clash.yaml  
+
+ripaojiedian：https://raw.githubusercontent.com/ripaojiedian/freenode/refs/heads/main/clash  
+
+datiya：https://free.datiya.com/  
